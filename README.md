@@ -6,11 +6,11 @@ A comprehensive civic complaint management system built with Next.js and Supabas
 
 
 
-## 🚀 FeaturesA comprehensive civic complaint management system built with Next.js and Supabase, featuring dual storage system (localStorage + Supabase), admin dashboard, and complete user management.A comprehensive civic complaint management system built with Next.js and Supabase, featuring dual storage system (localStorage + Supabase), admin dashboard, and complete user management.
+## FeaturesA comprehensive civic complaint management system built with Next.js and Supabase, featuring dual storage system (localStorage + Supabase), admin dashboard, and complete user management.A comprehensive civic complaint management system built with Next.js and Supabase, featuring dual storage system (localStorage + Supabase), admin dashboard, and complete user management.
 
 
 
-### 🏛️ **Civic Complaint Management**
+### **Civic Complaint Management**
 
 - **File Complaints** - Submit civic issues with details, location, and images
 
@@ -22,7 +22,7 @@ A comprehensive civic complaint management system built with Next.js and Supabas
 
 
 
-### 🔐 **Authentication & Authorization**### 🏛️ **Civic Complaint Management**### 🏛️ **Civic Complaint Management**
+### **Authentication & Authorization**### 🏛️ **Civic Complaint Management**### **Civic Complaint Management**
 
 - **Email/Password Authentication** - Traditional login and signup with validation
 
@@ -34,7 +34,7 @@ A comprehensive civic complaint management system built with Next.js and Supabas
 
 
 
-### 👥 **Admin Dashboard**- **Dual Storage** - localStorage persistence + Supabase cloud storage- **Dual Storage** - localStorage persistence + Supabase cloud storage
+### **Admin Dashboard**- **Dual Storage** - localStorage persistence + Supabase cloud storage- **Dual Storage** - localStorage persistence + Supabase cloud storage
 
 - **Complaint Management** - View, update, and manage all complaints
 
@@ -46,7 +46,7 @@ A comprehensive civic complaint management system built with Next.js and Supabas
 
 
 
-### 🎨 **Modern UI/UX**### 🔐 **Authentication & Authorization**### 🔐 **Authentication & Authorization**
+### **Modern UI/UX**### **Authentication & Authorization**### **Authentication & Authorization**
 
 - **Custom Theme** - #659BB9 (blue) primary color with #FAFAFA off-white accents
 
@@ -58,7 +58,7 @@ A comprehensive civic complaint management system built with Next.js and Supabas
 
 
 
-## 💻 Tech Stack- **Session Management** - Persistent authentication state- **Session Management** - Persistent authentication state
+## Tech Stack- **Session Management** - Persistent authentication state- **Session Management** - Persistent authentication state
 
 
 
@@ -70,13 +70,13 @@ A comprehensive civic complaint management system built with Next.js and Supabas
 
 - **Database**: Supabase (PostgreSQL)
 
-- **Storage**: Dual system - localStorage + Supabase### 👥 **Admin Dashboard**### 👥 **Admin Dashboard**
+- **Storage**: Dual system - localStorage + Supabase### **Admin Dashboard**### **Admin Dashboard**
 
 - **Styling**: Custom theme with CSS variables
 
 - **Complaint Management** - View, update, and manage all complaints- **Complaint Management** - View, update, and manage all complaints
 
-## 🛠️ Quick Setup
+## Quick Setup
 
 - **User Management** - View registered users and manage accounts- **User Management** - View registered users and manage accounts
 
@@ -94,7 +94,7 @@ cd civic-alert- **Analytics** - Dashboard with complaint statistics and recent a
 
 ### 2. Install Dependencies
 
-```bash### 🎨 **Modern UI/UX**### 🎨 **Modern UI/UX**
+```bash### **Modern UI/UX**### **Modern UI/UX**
 
 npm install
 
@@ -118,7 +118,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key_here- **Accessible** - Buil
 
 ### 4. Run Development Server
 
-```bash### 📱 **User Experience**### � **User Experience**
+```bash### **User Experience**### **User Experience**
 
 npm run dev
 
@@ -128,7 +128,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 - **Feedback System** - Users can provide feedback on the system- **Feedback System** - Users can provide feedback on the system
 
-## 📁 Project Structure
+## Project Structure
 
 - **Real-time Updates** - Live status updates and notifications- **Real-time Updates** - Live status updates and notifications
 
@@ -206,7 +206,7 @@ src/
 
 
 
-## 🎯 Usage### 2. Environment Configuration
+## Usage### 2. Environment Configuration
 
 
 
@@ -234,7 +234,7 @@ src/
 
 
 
-## 📱 Key Pages```
+## Key Pages```
 
 
 
@@ -252,7 +252,7 @@ src/
 
 You'll need to configure your Supabase project:\`\`\`
 
-## 🎨 Design Features
+## Design Features
 
 
 
@@ -282,7 +282,7 @@ You'll need to configure your Supabase project:\`\`\`
 
 
 
-## 🚀 Deployment```bash2. Navigate to Authentication > Settings > Auth Providers
+## Deployment```bash2. Navigate to Authentication > Settings > Auth Providers
 
 
 
